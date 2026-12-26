@@ -23,3 +23,6 @@ Die Datei ist eine erste Version, kein Medizinprodukt. Kein Ersatz für Diagnost
 
 
 Version mit stabilem Trainingskalender: Der grüne Monatskalender befindet sich unter Training. Ein grüner Tag bedeutet mindestens eine gespeicherte Krafteinheit. Gespeicherte Einträge werden aus dem vorhandenen lokalen Browser-Speicher gelesen, beim Wechsel des Browsers/Datei-Ursprungs ggf. Backup importieren.
+
+UPDATE: Trainingsbereich mit Satzpausentimer (60/90/120 Sekunden) und aufklappbaren Übungshinweisen samt symbolischer Illustration. Die Emojis sind keine anatomisch exakten Übungsfotos.
+Nach GitHub-Upload Seite auf iPhone neu öffnen; bei alter Version ggf. App schließen und neu starten.
