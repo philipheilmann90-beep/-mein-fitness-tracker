@@ -1,28 +1,20 @@
-MEIN FITNESS-TRACKER – VERSION 0.1
+MEIN FITNESS-TRACKER – Komplettupdate 0.3
 
-INHALT
-- index.html: App mit Training, Cardio, Erfolgen, Blutdruck
-- manifest.webmanifest / icon.svg / sw.js: installierbare Offline-Web-App
+Enthalten:
+- 3-Tage-Kraftplan, Offline-Übungsillustrationen und Anleitungen
+- Satzpausentimer, zuletzt verwendete Gewichte, grüner Monatskalender
+- Cardio, Körpermaße, Trainingshistorie, Blutdrucktabelle, Verlauf und Backup
+- Blutdruck-Erinnerungszeiten und optionaler ICS-Kalenderexport (nicht bedingte Termine!)
+- Verbesserter Netzwerk-zuerst-Updateprozess mit Update-Hinweis
 
-WINDOWS TESTEN
-1. ZIP entpacken.
-2. index.html doppelklicken. Die App sollte im Browser starten.
-3. Bei lokalem Datei-Aufruf funktioniert die Offline-Installation noch nicht; dazu ist HTTPS-Hosting nötig.
+EINMALIGES UPDATE AUF GITHUB
+1. Backup direkt auf dem iPhone unter Mehr > Backup exportieren sichern.
+2. Auf GitHub im Repository die bestehenden Dateien index.html, sw.js, icon.svg, manifest.webmanifest, README.txt mit den neuen Versionen ERSETZEN (gleiche Pfade im Hauptverzeichnis, nicht einen neuen Ordner hinzufügen).
+3. GitHub Pages Veröffentlichung abwarten, dann die App schließen und neu öffnen.
+4. In der App unter dem Titel steht Version 0.3. Falls dort noch 0.2 steht, im Safari-Tab die Adresse mit ?v=3 öffnen; App neu starten. Nicht sofort löschen, da Datenverlust droht.
 
-AUF IPHONE NUTZEN
-1. Den Inhalt des Ordners auf einen statischen HTTPS-Webhost laden (z. B. GitHub Pages).
-2. Die HTTPS-Adresse in Safari auf dem iPhone öffnen.
-3. Teilen -> Zum Home-Bildschirm -> Hinzufügen.
-4. Zunächst einen Testeintrag machen. Daten werden im Browser lokal gespeichert; regelmäßig in "Mehr" ein Backup exportieren.
-
-WICHTIG
-Diese erste App-Version hat noch KEINE Push-Erinnerungen und KEINEN Apple-Health-Zugriff.
-Blutdruck-Erinnerungen 04:00/04:15, 18:45/19:00 und 21:00/21:15 müssen vorerst über iPhone-Wecker oder Erinnerungen erfolgen.
-HealthKit erfordert eine spätere native iOS-Komponente. Web Push erfordert eine dafür eingerichtete HTTPS-Push-Infrastruktur.
-Die Datei ist eine erste Version, kein Medizinprodukt. Kein Ersatz für Diagnostik oder ärztliche Beratung.
-
-
-Version mit stabilem Trainingskalender: Der grüne Monatskalender befindet sich unter Training. Ein grüner Tag bedeutet mindestens eine gespeicherte Krafteinheit. Gespeicherte Einträge werden aus dem vorhandenen lokalen Browser-Speicher gelesen, beim Wechsel des Browsers/Datei-Ursprungs ggf. Backup importieren.
-
-UPDATE: Trainingsbereich mit Satzpausentimer (60/90/120 Sekunden) und aufklappbaren Übungshinweisen samt symbolischer Illustration. Die Emojis sind keine anatomisch exakten Übungsfotos.
-Nach GitHub-Upload Seite auf iPhone neu öffnen; bei alter Version ggf. App schließen und neu starten.
+WICHTIGE TECHNISCHE GRENZEN
+- Eine statische GitHub-Pages-Web-App hat keinen direkten Zugriff auf Apple Health / HealthKit. Für automatischen Pulsimport wird eine native iPhone-App benötigt.
+- Echte Web-Push-Erinnerungen im Hintergrund erfordern zusätzlich einen Push-Server und Berechtigung. Der ICS-Kalenderexport ist optional; die Erinnerungen sind nicht an die Erfassung gekoppelt und werden NICHT automatisch abgesagt.
+- Bereits gespeicherte Daten bleiben bei einem Update unter derselben App-Installation und Domain normalerweise erhalten. Backups schützen vor Browser-/iOS-Datenverlust.
+- Bilder sind bewusst schematische lokale SVG-Zeichnungen ohne externe Bildlinks.
