@@ -20,3 +20,5 @@ WICHTIGE TECHNISCHE GRENZEN
 - Bilder sind bewusst schematische lokale SVG-Zeichnungen ohne externe Bildlinks.
 
 Version 0.4: Klare dreistufige Anleitungen und direkte Links zu Übungstechnik-Videos anstelle unklarer Strichzeichnungen.
+
+Version 0.5: 15 Übungen mit jeweils Ausgangs- und Endposition (RepDB-Bilder), Schritt-für-Schritt-Anleitungen und Video-Suchlinks. Die Illustrationen werden aus dem RepDB-GitHub-Repository geladen und benötigen Internet. Quellenhinweis in der App unter Mehr. Keine automatische Gesundheitsdatensynchronisation oder Push-Alarmierung.
