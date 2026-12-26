@@ -18,3 +18,5 @@ WICHTIGE TECHNISCHE GRENZEN
 - Echte Web-Push-Erinnerungen im Hintergrund erfordern zusätzlich einen Push-Server und Berechtigung. Der ICS-Kalenderexport ist optional; die Erinnerungen sind nicht an die Erfassung gekoppelt und werden NICHT automatisch abgesagt.
 - Bereits gespeicherte Daten bleiben bei einem Update unter derselben App-Installation und Domain normalerweise erhalten. Backups schützen vor Browser-/iOS-Datenverlust.
 - Bilder sind bewusst schematische lokale SVG-Zeichnungen ohne externe Bildlinks.
+
+Version 0.4: Klare dreistufige Anleitungen und direkte Links zu Übungstechnik-Videos anstelle unklarer Strichzeichnungen.
