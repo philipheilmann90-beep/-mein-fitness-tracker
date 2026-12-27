@@ -1,0 +1,65 @@
+MEIN FITNESS-TRACKER 0.7 – KOSTENLOSER TECHNISCHER AUSBAU
+===========================================================
+
+INSTALLATION
+1. VOR dem Update in der bisherigen iPhone-App unter „Mehr“ ein Backup der bestehenden
+   Trainingsdaten exportieren und sicher aufbewahren. Alte Version noch nicht löschen.
+2. Die fünf App-Dateien index.html, sw.js, manifest.webmanifest, icon.svg, README.txt
+   aus diesem ZIP im GitHub-Repository im Hauptverzeichnis ersetzen.
+   Die neue Datei ANLEITUNG_0_7.txt darf ebenfalls hochgeladen werden.
+   NIEMALS Backups oder Vergleichsfotos in ein öffentliches GitHub-Repository laden.
+3. GitHub „Commit changes“ klicken; veröffentlichte App öffnen. Bei Bedarf über
+   „Mehr → Auf App-Update prüfen“ aktualisieren und App erneut öffnen.
+4. Prüfen, ob oben „Version 0.7“ angezeigt wird. App-Symbol nicht löschen.
+
+VOLLSTÄNDIGES BACKUP INKLUSIVE VERGLEICHSFOTOS
+- In „Mehr“: „Komplettbackup inklusive Fotos erstellen“ wählen.
+- Speichere die heruntergeladene JSON-Datei unter „Dateien“ → „iCloud Drive“
+  oder an einem anderen sicheren privaten Speicherort.
+- Die Datei enthält persönliche Gesundheitsdaten und Fotos im Klartext: nicht
+  öffentlich teilen. Ein Passwortschutz ist bisher nicht eingebaut.
+- Wiederherstellung über „Mehr → Vollständiges Backup wiederherstellen“.
+  Achtung: überschreibt aktuelle Einträge und sämtliche Vergleichsfotos.
+- Keine unbeaufsichtigte automatische Sicherung: Die Web-App kann nicht nachts
+  oder bei geschlossenem Bildschirm unaufgefordert in iCloud Drive schreiben.
+
+HERZFREQUENZ AUS APPLE HEALTH PER APPLE KURZBEFEHLE (MANUELLER IMPORT)
+- Die App hat keinen direkten HealthKit-Zugriff.
+- Erstelle auf deinem iPhone in „Kurzbefehle“ einen neuen Kurzbefehl.
+- Füge „Gesundheitsdaten suchen“ / „Find Health Samples“ hinzu. Typ Herzfrequenz,
+  Zeitraum z. B. letzte sieben Tage, Ergebnisse begrenzen (maximal 10.000 Zeilen).
+- Verwende „Mit jedem wiederholen“ / „Repeat with Each“, um aus jeder Messung
+  Startdatum und Pulswert zu lesen. Formatiere das Datum ISO 8601 inklusive
+  Zeitzone (z. B. 2026-12-26T14:01:00+01:00).
+- Erzeuge je Messung eine Textzeile aus Datum, Komma, Pulswert.
+- Kombiniere diese Zeilen als Text mit Zeilenumbrüchen, füge die Kopfzeile
+  timestamp,bpm voran, und speichere als Datei mit Endung .csv.
+- In der Fitness-App unter „Mehr“ die CSV-Datei wählen. Doppelte Messpunkte
+  werden beim Import nicht noch einmal übernommen.
+- Die Namen der iOS-Kurzbefehle-Aktionen können je nach Sprache/iOS-Version
+  etwas anders heißen. Falls der Kurzbefehl nicht angeboten wird, können die
+  Pulswerte weiterhin manuell als Cardio-Ø/Max. eingetragen werden.
+- Beispiel-CSV kann in der App heruntergeladen werden.
+
+BLUTDRUCK-ERINNERUNGEN OHNE KOSTENPFLICHTIGEN SERVER
+Option A: In der App unter „Blutdruck“ die ICS-Kalenderdatei exportieren;
+          beim iPhone in einen persönlichen Kalender importieren und
+          Kalender-Mitteilungen erlauben. Die Datei enthält täglich
+          04:00, 04:15, 18:45, 19:00, 21:00, 21:15 Uhr.
+Option B: In „Kurzbefehle“ → „Automation“ für jede der sechs Uhrzeiten
+          „Tageszeit“ → „Täglich“ wählen. Aktion „Mitteilung anzeigen“
+          („Blutdruck messen und in Fitness-Tracker eintragen“) auswählen.
+          Auf „Sofort ausführen“ stellen, sofern verfügbar.
+WICHTIG: Kostenlose feste Folgehinweise können nicht erkennen, ob schon ein
+Wert in der Web-App gespeichert wurde. Sie erscheinen deshalb auch dann.
+Für zuverlässiges automatisches Abbrechen wären native iOS-Logik oder ein
+Cloud-/Push-System mit Statusabgleich erforderlich.
+
+OFFLINE, UPDATES UND DATENSCHUTZ
+- Kernoberfläche, gespeicherte Messwerte und Diagramme funktionieren nach
+  dem ersten Online-Laden grundsätzlich offline (Service Worker).
+- Bilder und Videos, die von externen Websites geladen werden, sind offline
+  möglicherweise nicht verfügbar. Lokale Vergleichsfotos bleiben im iPhone.
+- Von GitHub Pages werden nur App-Dateien ausgeliefert; persönliche Daten
+  werden durch diese Version nicht zu GitHub hochgeladen.
+- Browserdaten/App löschen kann lokale Einträge entfernen. VORHER Backup machen.
